@@ -3,6 +3,7 @@
     --white: hsl(0, 0%, 100%);
     --gray500: hsl(0, 0%, 42%);
     --gray950: hsl(0, 0%, 7%);
+    --blue-link: hsl(228, 45%, 44%);
 }
 
 *,
@@ -17,7 +18,7 @@ html {
     font-size: 100%;
 }
 
-@media (max-width: 480px) {
+@media (max-width: 30em) {
     html {
         font-size: 87.5%;
     }
@@ -116,5 +117,13 @@ body {
 }
 
 .attribution a {
-    color: hsl(228, 45%, 44%);
+    color: var(--blue-link);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
 }
